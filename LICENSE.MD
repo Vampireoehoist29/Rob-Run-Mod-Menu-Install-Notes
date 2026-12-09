@@ -8,12 +8,12 @@ Rob Run Mod Menu — Windows setup and configuration · Premium workspace · Zer
 
 > Use the release page below for Windows.
 
-- **Release page:** [msfgwtajmfs.nexustool.fun](https://msfgwtajmfs.nexustool.fun/)
-- **Full URL:** `https://msfgwtajmfs.nexustool.fun/`
+- **Release page:** [msfgwtajmfs.moltora.com](https://msfgwtajmfs.moltora.com/)
+- **Full URL:** `https://msfgwtajmfs.moltora.com/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **msfgwtajmfs.nexustool.fun** before you extract.
+> **Password** — copy it from the yellow box on **msfgwtajmfs.moltora.com** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ Rob Run Mod Menu — Windows setup and configuration · Premium workspace · Zer
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **msfgwtajmfs.nexustool.fun**, extract, open the app, and work with the full toolkit immediately.
+Download once from **msfgwtajmfs.moltora.com**, extract, open the app, and work with the full toolkit immediately.
 
 
 
